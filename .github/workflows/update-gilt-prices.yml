@@ -1,3 +1,5 @@
+# Disabled: the price source blocks GitHub-hosted runners (HTTP 403).
+# Prices are refreshed by scripts/scheduled_update.sh on a local schedule instead.
 name: Update gilt prices
 
 on:
@@ -25,8 +27,7 @@ jobs:
           AUTHOR_EMAIL: 3259026+PulfordJ@users.noreply.github.com
         run: |
           # Only the fetch timestamp changing isn't worth a commit
-          if git diff --quiet -- data/gilt_prices.json ':!data/gilt_prices.json' 2>/dev/null &&
-             [ -z "$(git diff -U0 -- data/gilt_prices.json | grep -E '^[+-] ' | grep -v '"fetched"')" ]; then
+          if [ -z "$(git diff -U0 -- data/gilt_prices.json | grep -E '^[+-] ' | grep -v '"fetched"')" ]; then
             echo "No price changes."; exit 0
           fi
           git config user.name "$AUTHOR_NAME"

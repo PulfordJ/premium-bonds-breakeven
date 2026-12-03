@@ -30,7 +30,7 @@ Gains on gilts held directly are free of CGT, so a gilt with a tiny coupon tradi
 
 ![After-tax yields of short gilts by tax band](figures/gilts_after_tax.png)
 
-Gilt prices refresh automatically every weekday ([workflow](.github/workflows/update-gilt-prices.yml)); the table below is a snapshot from 30 Nov 2026.
+Gilt prices refresh automatically on weekday evenings ([scripts/scheduled_update.sh](scripts/scheduled_update.sh)); the table below is a snapshot from 30 Nov 2026.
 
 | On £30k, additional-rate (49%) | After tax | After tax & inflation |
 |---|---|---|
