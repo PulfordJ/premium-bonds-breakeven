@@ -24,6 +24,22 @@ The prize fund rate is a mean that rare big prizes pull up. The median ("typical
 
 ![Premium Bonds return distribution by holding](figures/pb_returns.png)
 
+## Short low-coupon gilts
+
+Gains on gilts held directly are free of CGT, so a gilt with a tiny coupon trading below par returns almost everything tax-free. **[gilts.ipynb](gilts.ipynb)** computes the after-tax yield to maturity of short gilts for each band (prices 30 Nov 2026), allowing for coupon tax, the 2027 rate rise and the Accrued Income Scheme:
+
+![After-tax yields of short gilts by tax band](figures/gilts_after_tax.png)
+
+| On £30k, additional-rate (49%) | After tax | After tax & inflation |
+|---|---|---|
+| Easy-access savings at 4.4% | 2.24% | −1.3% |
+| Premium Bonds, typical year | 3.67% | +0.1% |
+| Premium Bonds, average | 4.35% | +0.7% |
+| **TN28** 0.125% Treasury 2028 | **3.95%** | +0.3% |
+| **TG29** 0.5% Treasury 2029 | **4.44%** | +0.8% |
+
+Low-coupon gilts lock in roughly the Premium Bonds *average* without the luck. High-coupon gilts like TR27 lose most of their yield to tax. Selling before maturity exposes you to price moves.
+
 ## Method
 
 * **Exact winnings distribution:** prize counts per draw are Poisson with mean *H·N<sub>v</sub>/B*. Every prize is a multiple of £25, so the yearly total is computed by exact convolution on a £25 grid, with no Monte Carlo noise. Prize table: NS&I, November 2026 draw.
@@ -36,10 +52,10 @@ Change the inputs in the first code cell (prize table, tax year, bands) and re-r
 
 ```bash
 nix develop                      # Python + Jupyter + matplotlib
-python build_notebook.py         # regenerate analysis.ipynb from source
-jupyter-nbconvert --to notebook --execute --inplace analysis.ipynb
+python build_notebook.py && python build_gilts.py   # regenerate notebooks from source
+jupyter-nbconvert --to notebook --execute --inplace analysis.ipynb gilts.ipynb
 ```
 
 *Not financial advice. Rates, prize tables and tax rules change, so check current figures before acting.*
 
-Sources: [NS&I November 2026 draw](https://www.nsandi.com/about-us/press-releases/2026/november-premium-bonds-two-millionaires-outer-london-and-shropshire) · [Deloitte: Budget 2026 savings tax rates](https://taxscape.deloitte.com/measures-budget-2026/savings-and-property-income-tax-rate-increases.aspx) · [Which?: best easy-access rates](https://www.which.co.uk/news/article/where-can-you-get-the-highest-interest-rate-on-your-savings-aonpP4Y2hOaW)
+Sources: [Gilt prices (Dividend Data)](https://www.dividenddata.co.uk/uk-gilts-prices-yields.py) · [NS&I November 2026 draw](https://www.nsandi.com/about-us/press-releases/2026/november-premium-bonds-two-millionaires-outer-london-and-shropshire) · [Deloitte: Budget 2026 savings tax rates](https://taxscape.deloitte.com/measures-budget-2026/savings-and-property-income-tax-rate-increases.aspx) · [Which?: best easy-access rates](https://www.which.co.uk/news/article/where-can-you-get-the-highest-interest-rate-on-your-savings-aonpP4Y2hOaW)
