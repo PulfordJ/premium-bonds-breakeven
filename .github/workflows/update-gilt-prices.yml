@@ -1,0 +1,37 @@
+name: Update gilt prices
+
+on:
+  schedule:
+    - cron: "30 18 * * 1-5"   # weekdays 18:30 UTC, after the UK market close
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: cachix/install-nix-action@v31
+
+      - name: Fetch prices and rebuild the gilts notebook
+        run: nix develop --command python update_gilt_prices.py --rebuild
+
+      - name: Commit if prices changed
+        env:
+          AUTHOR_NAME: John Pulford
+          AUTHOR_EMAIL: 3259026+PulfordJ@users.noreply.github.com
+        run: |
+          # Only the fetch timestamp changing isn't worth a commit
+          if git diff --quiet -- data/gilt_prices.json ':!data/gilt_prices.json' 2>/dev/null &&
+             [ -z "$(git diff -U0 -- data/gilt_prices.json | grep -E '^[+-] ' | grep -v '"fetched"')" ]; then
+            echo "No price changes."; exit 0
+          fi
+          git config user.name "$AUTHOR_NAME"
+          git config user.email "$AUTHOR_EMAIL"
+          price_date=$(python3 -c 'import json; print(json.load(open("data/gilt_prices.json"))["price_date"])')
+          git add data/gilt_prices.json gilts.ipynb figures/gilts_after_tax.png
+          git commit -m "chore: update gilt prices to ${price_date}"
+          git push

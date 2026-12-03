@@ -27,24 +27,35 @@ and compares it with Premium Bonds and a taxable easy-access account.
 
 > Not financial advice. Prices change daily; re-run with current prices before acting."""))
 
-cells.append(code('''from datetime import date
+cells.append(code('''import json
+from calendar import monthrange
+from datetime import date, timedelta
 import matplotlib.pyplot as plt
 
-PRICE_DATE = date(2026, 11, 30)
-SETTLE = date(2026, 12, 1)
+# Prices come from data/gilt_prices.json; refresh with: python update_gilt_prices.py --rebuild
+PRICES = json.load(open("data/gilt_prices.json"))
+PRICE_DATE = date.fromisoformat(PRICES["price_date"])
+SETTLE = PRICE_DATE + timedelta(days=1)                 # T+1 settlement (next business day)
+while SETTLE.weekday() >= 5:
+    SETTLE += timedelta(days=1)
 TAX_CHANGE = date(2027, 4, 6)   # savings rates rise by 4pp (Budget 2025 + Budget 2026, announced)
 
-# Clean prices and quoted gross redemption yields, 30 Nov 2026
-# Source: https://www.dividenddata.co.uk/uk-gilts-prices-yields.py
-GILTS = [  # ticker, coupon %, maturity, clean price, quoted GRY %
-    ("TG27", 1.25,  date(2027, 7, 22),  98.05, 4.351),
-    ("TN28", 0.125, date(2028, 1, 31),  95.65, 3.972),
-    ("TG28", 1.625, date(2028, 10, 22), 94.46, 4.718),
-    ("TG29", 0.5,   date(2029, 1, 31),  91.53, 4.651),
-    ("TR29", 0.875, date(2029, 10, 22), 89.60, 4.766),
-    ("TG30", 0.375, date(2030, 10, 22), 84.69, 4.727),
-    ("TR27", 4.25,  date(2027, 12, 7),  99.66, 4.594),   # high coupon, for contrast
-]
+# Selection: low-coupon (<= 2%) gilts maturing between 1 month and 5 years out,
+# plus the high-coupon (>= 4%) gilt maturing nearest to 1 year out, for contrast.
+MAX_COUPON, MAX_YEARS = 2.0, 5
+rows = [dict(g, maturity=date.fromisoformat(g["maturity"])) for g in PRICES["gilts"]]
+low = [g for g in rows if g["coupon"] <= MAX_COUPON
+       and SETTLE + timedelta(days=30) < g["maturity"] <= SETTLE + timedelta(days=365 * MAX_YEARS)]
+high = [g for g in rows if g["coupon"] >= 4 and g["maturity"] > SETTLE + timedelta(days=30)]
+contrast = min(high, key=lambda g: abs((g["maturity"] - SETTLE).days - 365)) if high else None
+GILTS = [(g["ticker"], g["coupon"], g["maturity"], g["clean_price"], g["gry"]) for g in low]
+if contrast:
+    GILTS.append((contrast["ticker"], contrast["coupon"], contrast["maturity"],
+                  contrast["clean_price"], contrast["gry"]))
+CONTRAST = contrast["ticker"] if contrast else None
+SITE_AFTER_TAX = {g["ticker"]: g["site_after_tax"] for g in rows}
+print(f"Prices as of {PRICE_DATE:%d %b %Y} ({PRICES['source']}); settlement {SETTLE:%d %b %Y}")
+print(f"{len(low)} low-coupon gilts selected" + (f", plus {CONTRAST} for contrast" if CONTRAST else ""))
 
 BANDS = {  # band: (savings tax before 6 Apr 2027, after)
     "Basic rate": (0.20, 0.24),
@@ -69,7 +80,8 @@ maturity (tax-free). The after-tax yield is the annual IRR of those flows, compa
 
 cells.append(code('''def add_months(d, m):
     y, mo = divmod(d.month - 1 + m, 12)
-    return date(d.year + y, mo + 1, d.day)
+    y, mo = d.year + y, mo + 1
+    return date(y, mo, min(d.day, monthrange(y, mo)[1]))
 
 
 def coupon_dates(maturity):
@@ -119,13 +131,20 @@ for t, c, m, p, _ in GILTS:
         row[band] = n
     results[t] = (g, row, md_)
     print(f"{t:<6}{c:>6.3g}%{m.strftime('%b %Y'):>12}{p:>8.2f}{g:>8.2%}"
-          + "".join(f"{row[b]:>15.2%}" for b in BANDS) + f"{-md_ / 100:>11.1%}")'''))
+          + "".join(f"{row[b]:>15.2%}" for b in BANDS) + f"{-md_ / 100:>11.1%}")
+
+# Cross-check against the price source's own after-tax YTM (additional rate, 2027 rates)
+diffs = [abs(results[t][1]["Additional rate"] * 100 - SITE_AFTER_TAX[t]["additional2"])
+         for t, *_ in GILTS if "additional2" in SITE_AFTER_TAX.get(t, {})]
+if diffs:
+    print(f"\\nCross-check vs source's additional-rate after-tax YTM: max difference {max(diffs):.2f}pp "
+          "(conventions differ slightly: half-yearly vs annual compounding, tax timing)")'''))
 
 cells.append(md("""**Rates +1pp** is the approximate price fall if gilt yields rise by one percentage point,
 which is what you'd lose if you had to sell early after such a rise (modified duration). It doesn't
 matter if you hold to maturity.
 
-The high-coupon **TR27** shows why the coupon matters: its gross yield is similar to the
+The last, high-coupon gilt shows why the coupon matters: its gross yield is similar to the
 low-coupon gilts, but for higher and additional-rate taxpayers most of its return is taxed."""))
 
 cells.append(code('''tickers = [g[0] for g in GILTS]
@@ -144,8 +163,9 @@ ax.annotate(f"Premium Bonds typical year, £30k ({PB_TYPICAL_30K:.2%})", (-0.4, 
 labels = [f"{t}\\n{c:g}% {m:%b %y}" for t, c, m, _, _ in GILTS]
 ax.set_xticks(range(len(tickers)), labels, fontsize=8.5)
 ax.set_ylabel("After-tax yield to maturity (%)")
-ax.set_title("Short gilts: after-tax yield by tax band (prices 30 Nov 2026)", loc="left", fontsize=11)
-ax.set_ylim(2, 5.2)
+ax.set_title(f"Short gilts: after-tax yield by tax band (prices {PRICE_DATE:%d %b %Y})", loc="left", fontsize=11)
+lowest = min(min(r[1].values()) for r in results.values())
+ax.set_ylim(min(2, lowest * 100 - 0.5), max(5.2, max(max(r[1].values()) for r in results.values()) * 100 + 0.4))
 ax.legend(frameon=False, loc="lower left", ncols=3)
 fig.tight_layout()
 fig.savefig("figures/gilts_after_tax.png", bbox_inches="tight")
@@ -160,7 +180,15 @@ cells.append(code('''def real(r):
     return (1 + r) / (1 + CPI) - 1
 
 
-PICKS = ["TN28", "TG29"]
+# Picks: best additional-rate after-tax yield maturing within ~18 months (most cash-like),
+# and within ~30 months (a little more yield for a little more time)
+def best_within(days):
+    pool = [t for t, c, m, *_ in GILTS if t != CONTRAST and (m - SETTLE).days <= days]
+    return max(pool, key=lambda t: results[t][1]["Additional rate"]) if pool else None
+
+
+PICKS = list(dict.fromkeys(t for t in (best_within(550), best_within(915)) if t))
+print("Picks:", ", ".join(f"{t} (matures {dict((g[0], g[2]) for g in GILTS)[t]:%b %Y})" for t in PICKS), "\\n")
 for band, (before, after) in BANDS.items():
     print(f"--- {band} ({before:.0%} now, {after:.0%} from Apr 2027; PSA assumed used) ---")
     rows = [(f"Easy-access {EASY_ACCESS:.1%} AER", EASY_ACCESS * (1 - after)),
@@ -175,11 +203,11 @@ cells.append(md("""## Takeaways
 
 * **Higher and additional-rate taxpayers:** short low-coupon gilts lock in roughly the Premium
   Bonds *average* return with no luck involved, and comfortably beat a taxable savings account.
-  TN28 (Jan 2028) is the most cash-like; TG29 (Jan 2029) pays about half a point more for one more year.
+  The shortest picks above are the most cash-like; slightly longer ones usually pay a bit more.
 * **Basic-rate taxpayers:** the tax saving is smaller, so the gap narrows. Under the PSA,
   savings interest may be tax-free anyway.
-* **Low-coupon gilts trade at a premium.** TN28's gross yield is below its neighbours because
-  other high-rate taxpayers want it too. After tax it still comes out level with or ahead of them.
+* **Low-coupon gilts trade at a premium.** The very lowest coupons often have a lower gross yield
+  than their neighbours because high-rate taxpayers want them too. Compare after-tax yields, not gross.
 * **Practicalities:** you need a general investment account, and percentage-based platform fees
   come straight off the yield. Coupons must be declared to HMRC. Selling before maturity exposes
   you to price moves (see *Rates +1pp*)."""))

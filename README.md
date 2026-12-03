@@ -30,6 +30,8 @@ Gains on gilts held directly are free of CGT, so a gilt with a tiny coupon tradi
 
 ![After-tax yields of short gilts by tax band](figures/gilts_after_tax.png)
 
+Gilt prices refresh automatically every weekday ([workflow](.github/workflows/update-gilt-prices.yml)); the table below is a snapshot from 30 Nov 2026.
+
 | On £30k, additional-rate (49%) | After tax | After tax & inflation |
 |---|---|---|
 | Easy-access savings at 4.4% | 2.24% | −1.3% |
@@ -52,6 +54,7 @@ Change the inputs in the first code cell (prize table, tax year, bands) and re-r
 
 ```bash
 nix develop                      # Python + Jupyter + matplotlib
+python update_gilt_prices.py     # fetch today's gilt prices into data/gilt_prices.json
 python build_notebook.py && python build_gilts.py   # regenerate notebooks from source
 jupyter-nbconvert --to notebook --execute --inplace analysis.ipynb gilts.ipynb
 ```
