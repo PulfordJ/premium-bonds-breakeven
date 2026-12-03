@@ -5,9 +5,12 @@ set -euo pipefail
 export PATH="/nix/var/nix/profiles/default/bin:$HOME/.nix-profile/bin:$PATH"
 cd "$(dirname "$0")/.."
 
-log="${XDG_STATE_HOME:-$HOME/.local/state}/gilt-price-update.log"
-mkdir -p "$(dirname "$log")"
-exec >>"$log" 2>&1
+# Under systemd, output goes to the journal; otherwise append to a log file.
+if [ -z "${INVOCATION_ID:-}" ]; then
+  log="${XDG_STATE_HOME:-$HOME/.local/state}/gilt-price-update.log"
+  mkdir -p "$(dirname "$log")"
+  exec >>"$log" 2>&1
+fi
 echo "=== $(date -Is)"
 
 git pull --rebase --quiet
