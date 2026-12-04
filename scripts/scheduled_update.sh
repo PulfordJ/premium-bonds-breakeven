@@ -15,16 +15,17 @@ echo "=== $(date -Is)"
 
 git pull --rebase --quiet
 nix develop --command python update_gilt_prices.py --rebuild
+nix develop --command python update_readme.py
 
 # Ignore runs where only the fetch timestamp changed
 if [ -z "$(git diff -U0 -- data/gilt_prices.json | grep -E '^[+-] ' | grep -v '"fetched"')" ]; then
-  git checkout -- data/gilt_prices.json gilts.ipynb figures/gilts_after_tax.png
+  git checkout -- data/gilt_prices.json gilts.ipynb figures/gilts_after_tax.png README.md
   echo "No price changes."
   exit 0
 fi
 
 price_date=$(python3 -c 'import json; print(json.load(open("data/gilt_prices.json"))["price_date"])')
-git add data/gilt_prices.json gilts.ipynb figures/gilts_after_tax.png
+git add data/gilt_prices.json gilts.ipynb figures/gilts_after_tax.png README.md
 git commit --quiet -m "chore: update gilt prices to ${price_date}"
 git push --quiet
 echo "Committed prices for ${price_date}."

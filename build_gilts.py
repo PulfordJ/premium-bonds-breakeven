@@ -212,6 +212,30 @@ cells.append(md("""## Takeaways
   come straight off the yield. Coupons must be declared to HMRC. Selling before maturity exposes
   you to price moves (see *Rates +1pp*)."""))
 
+cells.append(md("""## README summary
+
+`update_readme.py` copies the output of the cell below into `README.md`."""))
+
+cells.append(code('''after = BANDS["Additional rate"][1]
+lines = [f"Prices as of {PRICE_DATE.day} {PRICE_DATE:%b %Y}.", "",
+         f"| On £30k, additional-rate ({after:.0%}) | After tax | After tax & inflation |",
+         "|---|---|---|"]
+
+
+def table_row(name, r, bold=False):
+    y = f"{r:.2%}"
+    infl = f"{real(r):+.1%}".replace("-", "\\u2212")
+    lines.append(f"| {name} | {f'**{y}**' if bold else y} | {infl} |")
+
+
+table_row(f"Easy-access savings at {EASY_ACCESS:.1%}", EASY_ACCESS * (1 - after))
+table_row("Premium Bonds, typical year", PB_TYPICAL_30K)
+table_row("Premium Bonds, average", PB_AVERAGE)
+for t, c, m, *_ in GILTS:
+    if t in PICKS:
+        table_row(f"**{t}** {c:g}% Treasury {m.year}", results[t][1]["Additional rate"], bold=True)
+print("\\n".join(lines))''', metadata={"tags": ["readme-table"]}))
+
 nb = nbf.v4.new_notebook(cells=cells, metadata={
     "kernelspec": {"name": "python3", "display_name": "Python 3", "language": "python"},
     "language_info": {"name": "python"}})

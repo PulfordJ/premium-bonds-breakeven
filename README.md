@@ -26,19 +26,23 @@ The prize fund rate is a mean that rare big prizes pull up. The median ("typical
 
 ## Short low-coupon gilts
 
-Gains on gilts held directly are free of CGT, so a gilt with a tiny coupon trading below par returns almost everything tax-free. **[gilts.ipynb](gilts.ipynb)** computes the after-tax yield to maturity of short gilts for each band (prices 30 Nov 2026), allowing for coupon tax, the 2027 rate rise and the Accrued Income Scheme:
+Gains on gilts held directly are free of CGT, so a gilt with a tiny coupon trading below par returns almost everything tax-free. **[gilts.ipynb](gilts.ipynb)** computes the after-tax yield to maturity of short gilts for each band, allowing for coupon tax, the 2027 rate rise and the Accrued Income Scheme:
 
 ![After-tax yields of short gilts by tax band](figures/gilts_after_tax.png)
 
-Gilt prices refresh automatically on weekday evenings ([scripts/scheduled_update.sh](scripts/scheduled_update.sh)); the table below is a snapshot from 30 Nov 2026.
+Gilt prices refresh automatically on weekday evenings ([scripts/scheduled_update.sh](scripts/scheduled_update.sh)); the chart and table below update with them.
+
+<!-- gilt-table:start -->
+Prices as of 3 Dec 2026.
 
 | On £30k, additional-rate (49%) | After tax | After tax & inflation |
 |---|---|---|
 | Easy-access savings at 4.4% | 2.24% | −1.3% |
 | Premium Bonds, typical year | 3.67% | +0.1% |
 | Premium Bonds, average | 4.35% | +0.7% |
-| **TN28** 0.125% Treasury 2028 | **3.95%** | +0.3% |
-| **TG29** 0.5% Treasury 2029 | **4.44%** | +0.8% |
+| **TN28** 0.125% Treasury 2028 | **4.04%** | +0.4% |
+| **TG29** 0.5% Treasury 2029 | **4.53%** | +0.9% |
+<!-- gilt-table:end -->
 
 Low-coupon gilts lock in roughly the Premium Bonds *average* without the luck. High-coupon gilts like TR27 lose most of their yield to tax. Selling before maturity exposes you to price moves.
 
@@ -57,6 +61,7 @@ nix develop                      # Python + Jupyter + matplotlib
 python update_gilt_prices.py     # fetch today's gilt prices into data/gilt_prices.json
 python build_notebook.py && python build_gilts.py   # regenerate notebooks from source
 jupyter-nbconvert --to notebook --execute --inplace analysis.ipynb gilts.ipynb
+python update_readme.py                              # refresh the gilt table above
 ```
 
 *Not financial advice. Rates, prize tables and tax rules change, so check current figures before acting.*

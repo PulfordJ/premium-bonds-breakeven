@@ -21,6 +21,9 @@ jobs:
       - name: Fetch prices and rebuild the gilts notebook
         run: nix develop --command python update_gilt_prices.py --rebuild
 
+      - name: Refresh the README table
+        run: nix develop --command python update_readme.py
+
       - name: Commit if prices changed
         env:
           AUTHOR_NAME: John Pulford
@@ -33,6 +36,6 @@ jobs:
           git config user.name "$AUTHOR_NAME"
           git config user.email "$AUTHOR_EMAIL"
           price_date=$(python3 -c 'import json; print(json.load(open("data/gilt_prices.json"))["price_date"])')
-          git add data/gilt_prices.json gilts.ipynb figures/gilts_after_tax.png
+          git add data/gilt_prices.json gilts.ipynb figures/gilts_after_tax.png README.md
           git commit -m "chore: update gilt prices to ${price_date}"
           git push
