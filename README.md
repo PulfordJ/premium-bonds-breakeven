@@ -33,15 +33,15 @@ Gains on gilts held directly are free of CGT, so a gilt with a tiny coupon tradi
 Gilt prices refresh automatically on weekday evenings ([scripts/scheduled_update.sh](scripts/scheduled_update.sh)); the chart and table below update with them.
 
 <!-- gilt-table:start -->
-Prices as of 16 Dec 2026.
+Prices as of 17 Dec 2026.
 
 | On £30k, additional-rate (49%) | After tax | After tax & inflation |
 |---|---|---|
 | Easy-access savings at 4.4% | 2.24% | −1.3% |
 | Premium Bonds, typical year | 3.67% | +0.1% |
 | Premium Bonds, average | 4.35% | +0.7% |
-| **TN28** 0.125% Treasury 2028 | **3.82%** | +0.2% |
-| **TG29** 0.5% Treasury 2029 | **4.14%** | +0.5% |
+| **TN28** 0.125% Treasury 2028 | **3.85%** | +0.2% |
+| **TG29** 0.5% Treasury 2029 | **4.20%** | +0.6% |
 <!-- gilt-table:end -->
 
 Low-coupon gilts lock in roughly the Premium Bonds *average* without the luck. High-coupon gilts like TR27 lose most of their yield to tax. Selling before maturity exposes you to price moves.
