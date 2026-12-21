@@ -1,7 +1,7 @@
 {
  "source": "https://www.dividenddata.co.uk/uk-gilts-prices-yields.py",
- "price_date": "2026-12-18",
- "fetched": "2026-12-18T19:07:31",
+ "price_date": "2026-12-21",
+ "fetched": "2026-12-21T19:09:35",
  "gilts": [
   {
    "ticker": "T27A",
@@ -26,15 +26,15 @@
    "coupon": 3.75,
    "maturity": "2027-03-07",
    "clean_price": 99.91,
-   "gry": 4.147,
+   "gry": 4.162,
    "site_after_tax": {
-    "zero": 4.147,
-    "basic": 3.403,
-    "higher": 2.658,
-    "additional": 2.471,
-    "basic2": 3.254,
-    "higher2": 2.509,
-    "additional2": 2.322
+    "zero": 4.162,
+    "basic": 3.419,
+    "higher": 2.674,
+    "additional": 2.488,
+    "basic2": 3.27,
+    "higher2": 2.525,
+    "additional2": 2.338
    }
   },
   {
@@ -42,16 +42,16 @@
    "name": "1 1/4% Treasury Gilt 2027",
    "coupon": 1.25,
    "maturity": "2027-07-22",
-   "clean_price": 98.35,
-   "gry": 4.083,
+   "clean_price": 98.37,
+   "gry": 4.087,
    "site_after_tax": {
-    "zero": 4.083,
-    "basic": 3.83,
-    "higher": 3.576,
-    "additional": 3.513,
-    "basic2": 3.779,
-    "higher2": 3.525,
-    "additional2": 3.462
+    "zero": 4.087,
+    "basic": 3.834,
+    "higher": 3.58,
+    "additional": 3.517,
+    "basic2": 3.783,
+    "higher2": 3.53,
+    "additional2": 3.466
    }
   },
   {
@@ -59,16 +59,16 @@
    "name": "4 1/4% Treasury Gilt 2027",
    "coupon": 4.25,
    "maturity": "2027-12-07",
-   "clean_price": 99.92,
-   "gry": 4.334,
+   "clean_price": 99.95,
+   "gry": 4.302,
    "site_after_tax": {
-    "zero": 4.334,
-    "basic": 3.484,
-    "higher": 2.634,
-    "additional": 2.421,
-    "basic2": 3.314,
-    "higher2": 2.464,
-    "additional2": 2.251
+    "zero": 4.302,
+    "basic": 3.452,
+    "higher": 2.602,
+    "additional": 2.39,
+    "basic2": 3.282,
+    "higher2": 2.432,
+    "additional2": 2.22
    }
   },
   {
@@ -76,16 +76,16 @@
    "name": "0 1/8% Treasury Gilt 2028",
    "coupon": 0.125,
    "maturity": "2028-01-31",
-   "clean_price": 96.03,
-   "gry": 3.78,
+   "clean_price": 96.06,
+   "gry": 3.778,
    "site_after_tax": {
-    "zero": 3.78,
-    "basic": 3.754,
-    "higher": 3.728,
-    "additional": 3.722,
-    "basic2": 3.749,
-    "higher2": 3.723,
-    "additional2": 3.717
+    "zero": 3.778,
+    "basic": 3.753,
+    "higher": 3.727,
+    "additional": 3.72,
+    "basic2": 3.747,
+    "higher2": 3.722,
+    "additional2": 3.715
    }
   },
   {
@@ -93,16 +93,16 @@
    "name": "4 3/8% Treasury Gilt 2028",
    "coupon": 4.375,
    "maturity": "2028-03-07",
-   "clean_price": 99.73,
-   "gry": 4.6,
+   "clean_price": 99.72,
+   "gry": 4.61,
    "site_after_tax": {
-    "zero": 4.6,
-    "basic": 3.725,
-    "higher": 2.85,
-    "additional": 2.631,
-    "basic2": 3.55,
-    "higher2": 2.675,
-    "additional2": 2.456
+    "zero": 4.61,
+    "basic": 3.735,
+    "higher": 2.86,
+    "additional": 2.641,
+    "basic2": 3.56,
+    "higher2": 2.685,
+    "additional2": 2.466
    }
   },
   {
@@ -110,16 +110,16 @@
    "name": "4 1/2% Treasury Gilt 2028",
    "coupon": 4.5,
    "maturity": "2028-06-07",
-   "clean_price": 99.83,
-   "gry": 4.62,
+   "clean_price": 99.82,
+   "gry": 4.627,
    "site_after_tax": {
-    "zero": 4.62,
-    "basic": 3.719,
-    "higher": 2.819,
-    "additional": 2.593,
-    "basic2": 3.539,
-    "higher2": 2.638,
-    "additional2": 2.413
+    "zero": 4.627,
+    "basic": 3.727,
+    "higher": 2.826,
+    "additional": 2.601,
+    "basic2": 3.547,
+    "higher2": 2.646,
+    "additional2": 2.421
    }
   },
   {
@@ -127,16 +127,16 @@
    "name": "1 5/8% Treasury Gilt 2028",
    "coupon": 1.625,
    "maturity": "2028-10-22",
-   "clean_price": 94.97,
-   "gry": 4.498,
+   "clean_price": 94.96,
+   "gry": 4.516,
    "site_after_tax": {
-    "zero": 4.498,
-    "basic": 4.162,
-    "higher": 3.826,
-    "additional": 3.743,
-    "basic2": 4.095,
-    "higher2": 3.759,
-    "additional2": 3.675
+    "zero": 4.516,
+    "basic": 4.181,
+    "higher": 3.845,
+    "additional": 3.761,
+    "basic2": 4.114,
+    "higher2": 3.778,
+    "additional2": 3.694
    }
   },
   {
@@ -144,16 +144,16 @@
    "name": "6% Treasury Stock 2028",
    "coupon": 6.0,
    "maturity": "2028-12-07",
-   "clean_price": 102.88,
-   "gry": 4.456,
+   "clean_price": 102.89,
+   "gry": 4.444,
    "site_after_tax": {
-    "zero": 4.456,
-    "basic": 3.278,
-    "higher": 2.1,
-    "additional": 1.805,
-    "basic2": 3.042,
-    "higher2": 1.864,
-    "additional2": 1.569
+    "zero": 4.444,
+    "basic": 3.266,
+    "higher": 2.088,
+    "additional": 1.794,
+    "basic2": 3.031,
+    "higher2": 1.853,
+    "additional2": 1.558
    }
   },
   {
@@ -162,15 +162,15 @@
    "coupon": 0.5,
    "maturity": "2029-01-31",
    "clean_price": 92.27,
-   "gry": 4.357,
+   "gry": 4.372,
    "site_after_tax": {
-    "zero": 4.357,
-    "basic": 4.252,
-    "higher": 4.147,
-    "additional": 4.121,
-    "basic2": 4.231,
-    "higher2": 4.126,
-    "additional2": 4.1
+    "zero": 4.372,
+    "basic": 4.267,
+    "higher": 4.162,
+    "additional": 4.136,
+    "basic2": 4.246,
+    "higher2": 4.141,
+    "additional2": 4.115
    }
   },
   {
@@ -178,16 +178,16 @@
    "name": "4% Treasury Gilt 2029",
    "coupon": 4.0,
    "maturity": "2029-05-22",
-   "clean_price": 98.52,
-   "gry": 4.65,
+   "clean_price": 98.51,
+   "gry": 4.657,
    "site_after_tax": {
-    "zero": 4.65,
-    "basic": 3.843,
-    "higher": 3.036,
-    "additional": 2.835,
-    "basic2": 3.682,
-    "higher2": 2.875,
-    "additional2": 2.673
+    "zero": 4.657,
+    "basic": 3.85,
+    "higher": 3.043,
+    "additional": 2.841,
+    "basic2": 3.688,
+    "higher2": 2.881,
+    "additional2": 2.68
    }
   },
   {
@@ -195,16 +195,16 @@
    "name": "4 1/8% Treasury Gilt 2029",
    "coupon": 4.125,
    "maturity": "2029-07-22",
-   "clean_price": 98.76,
-   "gry": 4.636,
+   "clean_price": 98.74,
+   "gry": 4.646,
    "site_after_tax": {
-    "zero": 4.636,
-    "basic": 3.805,
-    "higher": 2.974,
-    "additional": 2.767,
-    "basic2": 3.639,
-    "higher2": 2.808,
-    "additional2": 2.601
+    "zero": 4.646,
+    "basic": 3.815,
+    "higher": 2.984,
+    "additional": 2.776,
+    "basic2": 3.649,
+    "higher2": 2.818,
+    "additional2": 2.61
    }
   },
   {
@@ -212,16 +212,16 @@
    "name": "0 7/8% Treasury Gilt 2029",
    "coupon": 0.875,
    "maturity": "2029-10-22",
-   "clean_price": 90.41,
-   "gry": 4.506,
+   "clean_price": 90.4,
+   "gry": 4.52,
    "site_after_tax": {
-    "zero": 4.506,
-    "basic": 4.32,
-    "higher": 4.134,
-    "additional": 4.088,
-    "basic2": 4.283,
-    "higher2": 4.097,
-    "additional2": 4.051
+    "zero": 4.52,
+    "basic": 4.335,
+    "higher": 4.149,
+    "additional": 4.102,
+    "basic2": 4.297,
+    "higher2": 4.112,
+    "additional2": 4.065
    }
   },
   {
@@ -229,16 +229,16 @@
    "name": "4 3/8% Treasury Gilt 2030",
    "coupon": 4.375,
    "maturity": "2030-03-07",
-   "clean_price": 99.14,
-   "gry": 4.664,
+   "clean_price": 99.12,
+   "gry": 4.671,
    "site_after_tax": {
-    "zero": 4.664,
-    "basic": 3.785,
-    "higher": 2.906,
-    "additional": 2.686,
-    "basic2": 3.609,
-    "higher2": 2.73,
-    "additional2": 2.511
+    "zero": 4.671,
+    "basic": 3.792,
+    "higher": 2.913,
+    "additional": 2.694,
+    "basic2": 3.617,
+    "higher2": 2.738,
+    "additional2": 2.518
    }
   },
   {
@@ -246,16 +246,16 @@
    "name": "4 5/8% Treasury Gilt 2030",
    "coupon": 4.625,
    "maturity": "2030-05-22",
-   "clean_price": 99.85,
-   "gry": 4.672,
+   "clean_price": 99.83,
+   "gry": 4.678,
    "site_after_tax": {
-    "zero": 4.672,
-    "basic": 3.746,
-    "higher": 2.821,
-    "additional": 2.589,
-    "basic2": 3.561,
-    "higher2": 2.636,
-    "additional2": 2.404
+    "zero": 4.678,
+    "basic": 3.753,
+    "higher": 2.827,
+    "additional": 2.596,
+    "basic2": 3.568,
+    "higher2": 2.642,
+    "additional2": 2.411
    }
   },
   {
@@ -264,15 +264,15 @@
    "coupon": 0.375,
    "maturity": "2030-10-22",
    "clean_price": 85.67,
-   "gry": 4.475,
+   "gry": 4.483,
    "site_after_tax": {
-    "zero": 4.475,
-    "basic": 4.393,
-    "higher": 4.311,
-    "additional": 4.29,
-    "basic2": 4.376,
-    "higher2": 4.294,
-    "additional2": 4.274
+    "zero": 4.483,
+    "basic": 4.401,
+    "higher": 4.32,
+    "additional": 4.299,
+    "basic2": 4.385,
+    "higher2": 4.303,
+    "additional2": 4.283
    }
   },
   {
@@ -280,16 +280,16 @@
    "name": "4 3/4% Treasury Gilt 2030",
    "coupon": 4.75,
    "maturity": "2030-12-07",
-   "clean_price": 100.62,
-   "gry": 4.577,
+   "clean_price": 100.61,
+   "gry": 4.579,
    "site_after_tax": {
-    "zero": 4.577,
-    "basic": 3.631,
-    "higher": 2.684,
-    "additional": 2.448,
-    "basic2": 3.441,
-    "higher2": 2.495,
-    "additional2": 2.258
+    "zero": 4.579,
+    "basic": 3.633,
+    "higher": 2.686,
+    "additional": 2.45,
+    "basic2": 3.444,
+    "higher2": 2.497,
+    "additional2": 2.261
    }
   },
   {
@@ -298,15 +298,15 @@
    "coupon": 4.125,
    "maturity": "2031-03-07",
    "clean_price": 97.94,
-   "gry": 4.667,
+   "gry": 4.668,
    "site_after_tax": {
-    "zero": 4.667,
-    "basic": 3.833,
-    "higher": 2.998,
-    "additional": 2.789,
-    "basic2": 3.666,
-    "higher2": 2.831,
-    "additional2": 2.622
+    "zero": 4.668,
+    "basic": 3.834,
+    "higher": 2.999,
+    "additional": 2.79,
+    "basic2": 3.667,
+    "higher2": 2.832,
+    "additional2": 2.623
    }
   },
   {
@@ -314,16 +314,16 @@
    "name": "0 1/4% Treasury Gilt 2031",
    "coupon": 0.25,
    "maturity": "2031-07-31",
-   "clean_price": 82.46,
-   "gry": 4.497,
+   "clean_price": 82.45,
+   "gry": 4.508,
    "site_after_tax": {
-    "zero": 4.497,
-    "basic": 4.442,
-    "higher": 4.386,
-    "additional": 4.372,
-    "basic2": 4.43,
-    "higher2": 4.375,
-    "additional2": 4.361
+    "zero": 4.508,
+    "basic": 4.452,
+    "higher": 4.396,
+    "additional": 4.382,
+    "basic2": 4.441,
+    "higher2": 4.385,
+    "additional2": 4.371
    }
   },
   {
@@ -331,16 +331,16 @@
    "name": "4% Treasury Gilt 2031",
    "coupon": 4.0,
    "maturity": "2031-10-22",
-   "clean_price": 97.16,
-   "gry": 4.661,
+   "clean_price": 97.12,
+   "gry": 4.671,
    "site_after_tax": {
-    "zero": 4.661,
-    "basic": 3.848,
-    "higher": 3.035,
-    "additional": 2.831,
-    "basic2": 3.685,
-    "higher2": 2.872,
-    "additional2": 2.669
+    "zero": 4.671,
+    "basic": 3.858,
+    "higher": 3.045,
+    "additional": 2.841,
+    "basic2": 3.695,
+    "higher2": 2.882,
+    "additional2": 2.679
    }
   },
   {
@@ -348,16 +348,16 @@
    "name": "1% Treasury Gilt 2032",
    "coupon": 1.0,
    "maturity": "2032-01-31",
-   "clean_price": 83.45,
-   "gry": 4.672,
+   "clean_price": 83.4,
+   "gry": 4.69,
    "site_after_tax": {
-    "zero": 4.672,
-    "basic": 4.45,
-    "higher": 4.229,
-    "additional": 4.174,
-    "basic2": 4.406,
-    "higher2": 4.185,
-    "additional2": 4.129
+    "zero": 4.69,
+    "basic": 4.468,
+    "higher": 4.247,
+    "additional": 4.192,
+    "basic2": 4.424,
+    "higher2": 4.203,
+    "additional2": 4.147
    }
   },
   {
@@ -365,16 +365,16 @@
    "name": "4 5/8% Treasury Gilt 2032",
    "coupon": 4.625,
    "maturity": "2032-03-07",
-   "clean_price": 99.63,
-   "gry": 4.704,
+   "clean_price": 99.59,
+   "gry": 4.713,
    "site_after_tax": {
-    "zero": 4.704,
-    "basic": 3.778,
-    "higher": 2.851,
-    "additional": 2.62,
-    "basic2": 3.593,
-    "higher2": 2.666,
-    "additional2": 2.434
+    "zero": 4.713,
+    "basic": 3.787,
+    "higher": 2.86,
+    "additional": 2.628,
+    "basic2": 3.601,
+    "higher2": 2.674,
+    "additional2": 2.443
    }
   },
   {
@@ -382,16 +382,16 @@
    "name": "4 1/4% Treasury Stock 2032",
    "coupon": 4.25,
    "maturity": "2032-06-07",
-   "clean_price": 98.03,
-   "gry": 4.662,
+   "clean_price": 97.98,
+   "gry": 4.673,
    "site_after_tax": {
-    "zero": 4.662,
-    "basic": 3.802,
-    "higher": 2.942,
-    "additional": 2.728,
-    "basic2": 3.63,
-    "higher2": 2.771,
-    "additional2": 2.556
+    "zero": 4.673,
+    "basic": 3.813,
+    "higher": 2.953,
+    "additional": 2.738,
+    "basic2": 3.641,
+    "higher2": 2.781,
+    "additional2": 2.566
    }
   },
   {
@@ -399,16 +399,16 @@
    "name": "3 1/4% Treasury Gilt 2033",
    "coupon": 3.25,
    "maturity": "2033-01-31",
-   "clean_price": 92.15,
-   "gry": 4.742,
+   "clean_price": 92.07,
+   "gry": 4.76,
    "site_after_tax": {
-    "zero": 4.742,
-    "basic": 4.061,
-    "higher": 3.381,
-    "additional": 3.21,
-    "basic2": 3.925,
-    "higher2": 3.244,
-    "additional2": 3.074
+    "zero": 4.76,
+    "basic": 4.079,
+    "higher": 3.398,
+    "additional": 3.227,
+    "basic2": 3.942,
+    "higher2": 3.261,
+    "additional2": 3.091
    }
   },
   {
@@ -416,16 +416,16 @@
    "name": "4 1/8% Treasury Gilt 2033",
    "coupon": 4.125,
    "maturity": "2033-03-07",
-   "clean_price": 96.62,
-   "gry": 4.758,
+   "clean_price": 96.55,
+   "gry": 4.772,
    "site_after_tax": {
-    "zero": 4.758,
-    "basic": 3.917,
-    "higher": 3.076,
-    "additional": 2.866,
-    "basic2": 3.749,
-    "higher2": 2.908,
-    "additional2": 2.698
+    "zero": 4.772,
+    "basic": 3.931,
+    "higher": 3.089,
+    "additional": 2.879,
+    "basic2": 3.763,
+    "higher2": 2.921,
+    "additional2": 2.711
    }
   },
   {
@@ -433,16 +433,16 @@
    "name": "0 7/8% Green Gilt 2033",
    "coupon": 0.875,
    "maturity": "2033-07-31",
-   "clean_price": 78.11,
-   "gry": 4.77,
+   "clean_price": 78.05,
+   "gry": 4.787,
    "site_after_tax": {
-    "zero": 4.77,
-    "basic": 4.569,
-    "higher": 4.369,
-    "additional": 4.319,
-    "basic2": 4.529,
-    "higher2": 4.329,
-    "additional2": 4.278
+    "zero": 4.787,
+    "basic": 4.586,
+    "higher": 4.385,
+    "additional": 4.335,
+    "basic2": 4.546,
+    "higher2": 4.345,
+    "additional2": 4.295
    }
   },
   {
@@ -450,16 +450,16 @@
    "name": "4 5/8% Treasury Gilt 2034",
    "coupon": 4.625,
    "maturity": "2034-01-31",
-   "clean_price": 98.87,
-   "gry": 4.814,
+   "clean_price": 98.77,
+   "gry": 4.831,
    "site_after_tax": {
-    "zero": 4.814,
-    "basic": 3.883,
-    "higher": 2.952,
-    "additional": 2.719,
-    "basic2": 3.696,
-    "higher2": 2.766,
-    "additional2": 2.533
+    "zero": 4.831,
+    "basic": 3.899,
+    "higher": 2.968,
+    "additional": 2.735,
+    "basic2": 3.713,
+    "higher2": 2.782,
+    "additional2": 2.549
    }
   },
   {
@@ -467,16 +467,16 @@
    "name": "4 1/4% Treasury Gilt 2034",
    "coupon": 4.25,
    "maturity": "2034-07-31",
-   "clean_price": 96.27,
-   "gry": 4.84,
+   "clean_price": 96.16,
+   "gry": 4.859,
    "site_after_tax": {
-    "zero": 4.84,
-    "basic": 3.972,
-    "higher": 3.103,
-    "additional": 2.886,
-    "basic2": 3.798,
-    "higher2": 2.93,
-    "additional2": 2.712
+    "zero": 4.859,
+    "basic": 3.99,
+    "higher": 3.12,
+    "additional": 2.903,
+    "basic2": 3.816,
+    "higher2": 2.947,
+    "additional2": 2.729
    }
   },
   {
@@ -484,16 +484,16 @@
    "name": "4 1/2% Treasury Gilt 2034",
    "coupon": 4.5,
    "maturity": "2034-09-07",
-   "clean_price": 97.91,
-   "gry": 4.827,
+   "clean_price": 97.8,
+   "gry": 4.844,
    "site_after_tax": {
-    "zero": 4.827,
-    "basic": 3.916,
-    "higher": 3.005,
-    "additional": 2.777,
-    "basic2": 3.734,
-    "higher2": 2.823,
-    "additional2": 2.595
+    "zero": 4.844,
+    "basic": 3.933,
+    "higher": 3.022,
+    "additional": 2.794,
+    "basic2": 3.751,
+    "higher2": 2.839,
+    "additional2": 2.612
    }
   },
   {
@@ -501,16 +501,16 @@
    "name": "4 1/2% Treasury Gilt 2035",
    "coupon": 4.5,
    "maturity": "2035-03-07",
-   "clean_price": 97.28,
-   "gry": 4.905,
+   "clean_price": 97.15,
+   "gry": 4.925,
    "site_after_tax": {
-    "zero": 4.905,
-    "basic": 3.991,
-    "higher": 3.077,
-    "additional": 2.848,
-    "basic2": 3.808,
-    "higher2": 2.894,
-    "additional2": 2.665
+    "zero": 4.925,
+    "basic": 4.01,
+    "higher": 3.095,
+    "additional": 2.867,
+    "basic2": 3.827,
+    "higher2": 2.912,
+    "additional2": 2.684
    }
   },
   {
@@ -518,16 +518,16 @@
    "name": "0 5/8% Treasury Gilt 2035",
    "coupon": 0.625,
    "maturity": "2035-07-31",
-   "clean_price": 70.33,
-   "gry": 4.883,
+   "clean_price": 70.23,
+   "gry": 4.905,
    "site_after_tax": {
-    "zero": 4.883,
-    "basic": 4.732,
-    "higher": 4.58,
-    "additional": 4.542,
-    "basic2": 4.701,
-    "higher2": 4.55,
-    "additional2": 4.512
+    "zero": 4.905,
+    "basic": 4.753,
+    "higher": 4.601,
+    "additional": 4.563,
+    "basic2": 4.723,
+    "higher2": 4.571,
+    "additional2": 4.533
    }
   },
   {
@@ -535,16 +535,16 @@
    "name": "4 3/4% Treasury Gilt 2035",
    "coupon": 4.75,
    "maturity": "2035-10-22",
-   "clean_price": 98.56,
-   "gry": 4.952,
+   "clean_price": 98.43,
+   "gry": 4.971,
    "site_after_tax": {
-    "zero": 4.952,
-    "basic": 3.994,
-    "higher": 3.037,
-    "additional": 2.797,
-    "basic2": 3.803,
-    "higher2": 2.845,
-    "additional2": 2.606
+    "zero": 4.971,
+    "basic": 4.012,
+    "higher": 3.054,
+    "additional": 2.814,
+    "basic2": 3.821,
+    "higher2": 2.862,
+    "additional2": 2.623
    }
   },
   {
@@ -552,16 +552,16 @@
    "name": "4 1/4% Treasury Stock 2036",
    "coupon": 4.25,
    "maturity": "2036-03-07",
-   "clean_price": 94.71,
-   "gry": 4.971,
+   "clean_price": 94.58,
+   "gry": 4.99,
    "site_after_tax": {
-    "zero": 4.971,
-    "basic": 4.094,
-    "higher": 3.217,
-    "additional": 2.998,
-    "basic2": 3.919,
-    "higher2": 3.042,
-    "additional2": 2.823
+    "zero": 4.99,
+    "basic": 4.112,
+    "higher": 3.235,
+    "additional": 3.016,
+    "basic2": 3.937,
+    "higher2": 3.059,
+    "additional2": 2.84
    }
   },
   {
@@ -569,16 +569,16 @@
    "name": "4 7/8% Treasury Gilt 2036",
    "coupon": 4.875,
    "maturity": "2036-07-31",
-   "clean_price": 98.99,
-   "gry": 5.008,
+   "clean_price": 98.85,
+   "gry": 5.027,
    "site_after_tax": {
-    "zero": 5.008,
-    "basic": 4.027,
-    "higher": 3.047,
-    "additional": 2.802,
-    "basic2": 3.831,
-    "higher2": 2.851,
-    "additional2": 2.605
+    "zero": 5.027,
+    "basic": 4.045,
+    "higher": 3.064,
+    "additional": 2.818,
+    "basic2": 3.849,
+    "higher2": 2.868,
+    "additional2": 2.622
    }
   },
   {
@@ -586,16 +586,16 @@
    "name": "4 5/8% Green Gilt 2037",
    "coupon": 4.625,
    "maturity": "2037-03-07",
-   "clean_price": 96.56,
-   "gry": 5.059,
+   "clean_price": 96.39,
+   "gry": 5.082,
    "site_after_tax": {
-    "zero": 5.059,
-    "basic": 4.115,
-    "higher": 3.171,
-    "additional": 2.936,
-    "basic2": 3.926,
-    "higher2": 2.983,
-    "additional2": 2.747
+    "zero": 5.082,
+    "basic": 4.137,
+    "higher": 3.192,
+    "additional": 2.956,
+    "basic2": 3.948,
+    "higher2": 3.003,
+    "additional2": 2.767
    }
   },
   {
@@ -603,16 +603,16 @@
    "name": "1 3/4% Treasury Gilt 2037",
    "coupon": 1.75,
    "maturity": "2037-09-07",
-   "clean_price": 72.73,
-   "gry": 5.081,
+   "clean_price": 72.6,
+   "gry": 5.102,
    "site_after_tax": {
-    "zero": 5.081,
-    "basic": 4.661,
-    "higher": 4.243,
-    "additional": 4.138,
-    "basic2": 4.577,
-    "higher2": 4.159,
-    "additional2": 4.055
+    "zero": 5.102,
+    "basic": 4.682,
+    "higher": 4.263,
+    "additional": 4.159,
+    "basic2": 4.598,
+    "higher2": 4.18,
+    "additional2": 4.075
    }
   },
   {
@@ -620,16 +620,16 @@
    "name": "3 3/4% Treasury Gilt 2038",
    "coupon": 3.75,
    "maturity": "2038-01-29",
-   "clean_price": 88.45,
-   "gry": 5.126,
+   "clean_price": 88.31,
+   "gry": 5.144,
    "site_after_tax": {
-    "zero": 5.126,
-    "basic": 4.319,
-    "higher": 3.514,
-    "additional": 3.313,
-    "basic2": 4.158,
-    "higher2": 3.353,
-    "additional2": 3.152
+    "zero": 5.144,
+    "basic": 4.337,
+    "higher": 3.531,
+    "additional": 3.33,
+    "basic2": 4.176,
+    "higher2": 3.37,
+    "additional2": 3.169
    }
   },
   {
@@ -637,16 +637,16 @@
    "name": "4 3/4% Treasury Stock 2038",
    "coupon": 4.75,
    "maturity": "2038-12-07",
-   "clean_price": 96.35,
-   "gry": 5.162,
+   "clean_price": 96.17,
+   "gry": 5.183,
    "site_after_tax": {
-    "zero": 5.162,
-    "basic": 4.191,
-    "higher": 3.22,
-    "additional": 2.977,
-    "basic2": 3.997,
-    "higher2": 3.026,
-    "additional2": 2.783
+    "zero": 5.183,
+    "basic": 4.211,
+    "higher": 3.239,
+    "additional": 2.996,
+    "basic2": 4.016,
+    "higher2": 3.044,
+    "additional2": 2.801
    }
   },
   {
@@ -654,16 +654,16 @@
    "name": "1 1/8% Treasury Gilt 2039",
    "coupon": 1.125,
    "maturity": "2039-01-31",
-   "clean_price": 63.96,
-   "gry": 5.162,
+   "clean_price": 63.82,
+   "gry": 5.185,
    "site_after_tax": {
-    "zero": 5.162,
-    "basic": 4.873,
-    "higher": 4.584,
-    "additional": 4.512,
-    "basic2": 4.815,
-    "higher2": 4.526,
-    "additional2": 4.454
+    "zero": 5.185,
+    "basic": 4.895,
+    "higher": 4.606,
+    "additional": 4.534,
+    "basic2": 4.837,
+    "higher2": 4.548,
+    "additional2": 4.476
    }
   },
   {
@@ -671,16 +671,16 @@
    "name": "4 1/4% Treasury Gilt 2039",
    "coupon": 4.25,
    "maturity": "2039-09-07",
-   "clean_price": 91.1,
-   "gry": 5.215,
+   "clean_price": 90.92,
+   "gry": 5.237,
    "site_after_tax": {
-    "zero": 5.215,
-    "basic": 4.316,
-    "higher": 3.419,
-    "additional": 3.194,
-    "basic2": 4.137,
-    "higher2": 3.239,
-    "additional2": 3.015
+    "zero": 5.237,
+    "basic": 4.336,
+    "higher": 3.438,
+    "additional": 3.213,
+    "basic2": 4.156,
+    "higher2": 3.258,
+    "additional2": 3.034
    }
   },
   {
@@ -688,16 +688,16 @@
    "name": "4 3/8% Treasury Gilt 2040",
    "coupon": 4.375,
    "maturity": "2040-01-31",
-   "clean_price": 91.82,
-   "gry": 5.245,
+   "clean_price": 91.63,
+   "gry": 5.266,
    "site_after_tax": {
-    "zero": 5.245,
-    "basic": 4.323,
-    "higher": 3.403,
-    "additional": 3.173,
-    "basic2": 4.139,
-    "higher2": 3.219,
-    "additional2": 2.989
+    "zero": 5.266,
+    "basic": 4.344,
+    "higher": 3.422,
+    "additional": 3.192,
+    "basic2": 4.159,
+    "higher2": 3.238,
+    "additional2": 3.008
    }
   },
   {
@@ -705,16 +705,16 @@
    "name": "4 1/4% Treasury Gilt 2040",
    "coupon": 4.25,
    "maturity": "2040-12-07",
-   "clean_price": 90.07,
-   "gry": 5.263,
+   "clean_price": 89.87,
+   "gry": 5.285,
    "site_after_tax": {
-    "zero": 5.263,
-    "basic": 4.356,
-    "higher": 3.452,
-    "additional": 3.226,
-    "basic2": 4.175,
-    "higher2": 3.271,
-    "additional2": 3.045
+    "zero": 5.285,
+    "basic": 4.377,
+    "higher": 3.472,
+    "additional": 3.246,
+    "basic2": 4.196,
+    "higher2": 3.291,
+    "additional2": 3.065
    }
   },
   {
@@ -722,16 +722,16 @@
    "name": "5 1/4% Treasury Gilt 2041",
    "coupon": 5.25,
    "maturity": "2041-01-31",
-   "clean_price": 99.54,
-   "gry": 5.296,
+   "clean_price": 99.33,
+   "gry": 5.317,
    "site_after_tax": {
-    "zero": 5.296,
-    "basic": 4.243,
-    "higher": 3.191,
-    "additional": 2.927,
-    "basic2": 4.033,
-    "higher2": 2.98,
-    "additional2": 2.717
+    "zero": 5.317,
+    "basic": 4.263,
+    "higher": 3.209,
+    "additional": 2.946,
+    "basic2": 4.052,
+    "higher2": 2.998,
+    "additional2": 2.735
    }
   },
   {
@@ -739,16 +739,16 @@
    "name": "1 1/4% Treasury Gilt 2041",
    "coupon": 1.25,
    "maturity": "2041-10-22",
-   "clean_price": 58.61,
-   "gry": 5.317,
+   "clean_price": 58.46,
+   "gry": 5.339,
    "site_after_tax": {
-    "zero": 5.317,
-    "basic": 4.977,
-    "higher": 4.639,
-    "additional": 4.554,
-    "basic2": 4.909,
-    "higher2": 4.571,
-    "additional2": 4.487
+    "zero": 5.339,
+    "basic": 4.999,
+    "higher": 4.66,
+    "additional": 4.575,
+    "basic2": 4.931,
+    "higher2": 4.592,
+    "additional2": 4.508
    }
   },
   {
@@ -756,16 +756,16 @@
    "name": "4 1/2% Treasury Gilt 2042",
    "coupon": 4.5,
    "maturity": "2042-12-07",
-   "clean_price": 90.7,
-   "gry": 5.375,
+   "clean_price": 90.48,
+   "gry": 5.397,
    "site_after_tax": {
-    "zero": 5.375,
-    "basic": 4.418,
-    "higher": 3.463,
-    "additional": 3.225,
-    "basic2": 4.227,
-    "higher2": 3.272,
-    "additional2": 3.034
+    "zero": 5.397,
+    "basic": 4.439,
+    "higher": 3.482,
+    "additional": 3.244,
+    "basic2": 4.247,
+    "higher2": 3.291,
+    "additional2": 3.053
    }
   },
   {
@@ -773,16 +773,16 @@
    "name": "4 3/4% Treasury Gilt 2043",
    "coupon": 4.75,
    "maturity": "2043-10-22",
-   "clean_price": 92.52,
-   "gry": 5.433,
+   "clean_price": 92.3,
+   "gry": 5.454,
    "site_after_tax": {
-    "zero": 5.433,
-    "basic": 4.435,
-    "higher": 3.439,
-    "additional": 3.19,
-    "basic2": 4.235,
-    "higher2": 3.24,
-    "additional2": 2.991
+    "zero": 5.454,
+    "basic": 4.455,
+    "higher": 3.457,
+    "additional": 3.208,
+    "basic2": 4.255,
+    "higher2": 3.258,
+    "additional2": 3.009
    }
   },
   {
@@ -790,16 +790,16 @@
    "name": "3 1/4% Treasury Gilt 2044",
    "coupon": 3.25,
    "maturity": "2044-01-22",
-   "clean_price": 75.74,
-   "gry": 5.449,
+   "clean_price": 75.54,
+   "gry": 5.471,
    "site_after_tax": {
-    "zero": 5.449,
-    "basic": 4.677,
-    "higher": 3.909,
-    "additional": 3.718,
-    "basic2": 4.523,
-    "higher2": 3.756,
-    "additional2": 3.565
+    "zero": 5.471,
+    "basic": 4.698,
+    "higher": 3.929,
+    "additional": 3.737,
+    "basic2": 4.544,
+    "higher2": 3.775,
+    "additional2": 3.584
    }
   },
   {
@@ -807,16 +807,16 @@
    "name": "3 1/2% Treasury Gilt 2045",
    "coupon": 3.5,
    "maturity": "2045-01-22",
-   "clean_price": 77.59,
-   "gry": 5.465,
+   "clean_price": 77.38,
+   "gry": 5.488,
    "site_after_tax": {
-    "zero": 5.465,
-    "basic": 4.644,
-    "higher": 3.828,
-    "additional": 3.624,
-    "basic2": 4.481,
-    "higher2": 3.665,
-    "additional2": 3.462
+    "zero": 5.488,
+    "basic": 4.665,
+    "higher": 3.847,
+    "additional": 3.644,
+    "basic2": 4.501,
+    "higher2": 3.684,
+    "additional2": 3.481
    }
   },
   {
@@ -824,16 +824,16 @@
    "name": "0 7/8% Treasury Gilt 2046",
    "coupon": 0.875,
    "maturity": "2046-01-31",
-   "clean_price": 45.62,
-   "gry": 5.512,
+   "clean_price": 45.48,
+   "gry": 5.533,
    "site_after_tax": {
-    "zero": 5.512,
-    "basic": 5.235,
-    "higher": 4.961,
-    "additional": 4.892,
-    "basic2": 5.18,
-    "higher2": 4.906,
-    "additional2": 4.838
+    "zero": 5.533,
+    "basic": 5.256,
+    "higher": 4.98,
+    "additional": 4.912,
+    "basic2": 5.2,
+    "higher2": 4.926,
+    "additional2": 4.857
    }
   },
   {
@@ -841,16 +841,16 @@
    "name": "4 1/4% Treasury Gilt 2046",
    "coupon": 4.25,
    "maturity": "2046-12-07",
-   "clean_price": 85.16,
-   "gry": 5.482,
+   "clean_price": 84.93,
+   "gry": 5.503,
    "site_after_tax": {
-    "zero": 5.482,
-    "basic": 4.538,
-    "higher": 3.598,
-    "additional": 3.364,
-    "basic2": 4.349,
-    "higher2": 3.411,
-    "additional2": 3.177
+    "zero": 5.503,
+    "basic": 4.558,
+    "higher": 3.616,
+    "additional": 3.382,
+    "basic2": 4.369,
+    "higher2": 3.429,
+    "additional2": 3.194
    }
   },
   {
@@ -858,16 +858,16 @@
    "name": "1 1/2% Treasury Gilt 2047",
    "coupon": 1.5,
    "maturity": "2047-07-22",
-   "clean_price": 50.705,
-   "gry": 5.544,
+   "clean_price": 50.535,
+   "gry": 5.567,
    "site_after_tax": {
-    "zero": 5.544,
-    "basic": 5.092,
-    "higher": 4.643,
-    "additional": 4.532,
-    "basic2": 5.002,
-    "higher2": 4.554,
-    "additional2": 4.443
+    "zero": 5.567,
+    "basic": 5.113,
+    "higher": 4.664,
+    "additional": 4.552,
+    "basic2": 5.023,
+    "higher2": 4.575,
+    "additional2": 4.463
    }
   },
   {
@@ -875,16 +875,16 @@
    "name": "1 3/4% Treasury Gilt 2049",
    "coupon": 1.75,
    "maturity": "2049-01-22",
-   "clean_price": 51.99,
-   "gry": 5.546,
+   "clean_price": 51.81,
+   "gry": 5.569,
    "site_after_tax": {
-    "zero": 5.546,
-    "basic": 5.021,
-    "higher": 4.502,
-    "additional": 4.374,
-    "basic2": 4.917,
-    "higher2": 4.4,
-    "additional2": 4.271
+    "zero": 5.569,
+    "basic": 5.042,
+    "higher": 4.523,
+    "additional": 4.394,
+    "basic2": 4.938,
+    "higher2": 4.419,
+    "additional2": 4.291
    }
   },
   {
@@ -892,16 +892,16 @@
    "name": "4 1/4% Treasury Gilt 2049",
    "coupon": 4.25,
    "maturity": "2049-12-07",
-   "clean_price": 83.7,
-   "gry": 5.509,
+   "clean_price": 83.46,
+   "gry": 5.531,
    "site_after_tax": {
-    "zero": 5.509,
-    "basic": 4.551,
-    "higher": 3.599,
-    "additional": 3.362,
-    "basic2": 4.36,
-    "higher2": 3.409,
-    "additional2": 3.172
+    "zero": 5.531,
+    "basic": 4.571,
+    "higher": 3.616,
+    "additional": 3.379,
+    "basic2": 4.379,
+    "higher2": 3.426,
+    "additional2": 3.189
    }
   },
   {
@@ -909,16 +909,16 @@
    "name": "0 5/8% Treasury Gilt 2050",
    "coupon": 0.625,
    "maturity": "2050-10-22",
-   "clean_price": 35.28,
-   "gry": 5.555,
+   "clean_price": 35.15,
+   "gry": 5.575,
    "site_after_tax": {
-    "zero": 5.555,
-    "basic": 5.324,
-    "higher": 5.094,
-    "additional": 5.037,
-    "basic2": 5.278,
-    "higher2": 5.048,
-    "additional2": 4.991
+    "zero": 5.575,
+    "basic": 5.343,
+    "higher": 5.113,
+    "additional": 5.056,
+    "basic2": 5.297,
+    "higher2": 5.067,
+    "additional2": 5.01
    }
   },
   {
@@ -926,16 +926,16 @@
    "name": "1 1/4% Treasury Gilt 2051",
    "coupon": 1.25,
    "maturity": "2051-07-31",
-   "clean_price": 42.3,
-   "gry": 5.595,
+   "clean_price": 42.15,
+   "gry": 5.616,
    "site_after_tax": {
-    "zero": 5.595,
-    "basic": 5.17,
-    "higher": 4.75,
-    "additional": 4.646,
-    "basic2": 5.085,
-    "higher2": 4.667,
-    "additional2": 4.563
+    "zero": 5.616,
+    "basic": 5.189,
+    "higher": 4.769,
+    "additional": 4.664,
+    "basic2": 5.105,
+    "higher2": 4.685,
+    "additional2": 4.581
    }
   },
   {
@@ -943,16 +943,16 @@
    "name": "3 3/4% Treasury Gilt 2052",
    "coupon": 3.75,
    "maturity": "2052-07-22",
-   "clean_price": 75.67,
-   "gry": 5.539,
+   "clean_price": 75.47,
+   "gry": 5.558,
    "site_after_tax": {
-    "zero": 5.539,
-    "basic": 4.633,
-    "higher": 3.734,
-    "additional": 3.511,
-    "basic2": 4.452,
-    "higher2": 3.556,
-    "additional2": 3.333
+    "zero": 5.558,
+    "basic": 4.649,
+    "higher": 3.749,
+    "additional": 3.526,
+    "basic2": 4.468,
+    "higher2": 3.57,
+    "additional2": 3.347
    }
   },
   {
@@ -960,16 +960,16 @@
    "name": "1 1/2% Green Gilt 2053",
    "coupon": 1.5,
    "maturity": "2053-07-31",
-   "clean_price": 43.68,
-   "gry": 5.592,
+   "clean_price": 43.515,
+   "gry": 5.613,
    "site_after_tax": {
-    "zero": 5.592,
-    "basic": 5.084,
-    "higher": 4.584,
-    "additional": 4.461,
-    "basic2": 4.983,
-    "higher2": 4.485,
-    "additional2": 4.362
+    "zero": 5.613,
+    "basic": 5.104,
+    "higher": 4.603,
+    "additional": 4.479,
+    "basic2": 5.003,
+    "higher2": 4.504,
+    "additional2": 4.381
    }
   },
   {
@@ -977,16 +977,16 @@
    "name": "3 3/4% Treasury Gilt 2053",
    "coupon": 3.75,
    "maturity": "2053-10-22",
-   "clean_price": 74.82,
-   "gry": 5.568,
+   "clean_price": 74.59,
+   "gry": 5.589,
    "site_after_tax": {
-    "zero": 5.568,
-    "basic": 4.652,
-    "higher": 3.745,
-    "additional": 3.52,
-    "basic2": 4.47,
-    "higher2": 3.565,
-    "additional2": 3.34
+    "zero": 5.589,
+    "basic": 4.671,
+    "higher": 3.762,
+    "additional": 3.536,
+    "basic2": 4.488,
+    "higher2": 3.581,
+    "additional2": 3.356
    }
   },
   {
@@ -994,16 +994,16 @@
    "name": "4 3/8% Treasury Gilt 2054",
    "coupon": 4.375,
    "maturity": "2054-07-31",
-   "clean_price": 83.33,
-   "gry": 5.563,
+   "clean_price": 83.08,
+   "gry": 5.584,
    "site_after_tax": {
-    "zero": 5.563,
-    "basic": 4.568,
-    "higher": 3.58,
-    "additional": 3.334,
-    "basic2": 4.37,
-    "higher2": 3.384,
-    "additional2": 3.138
+    "zero": 5.584,
+    "basic": 4.587,
+    "higher": 3.597,
+    "additional": 3.35,
+    "basic2": 4.388,
+    "higher2": 3.4,
+    "additional2": 3.154
    }
   },
   {
@@ -1011,16 +1011,16 @@
    "name": "1 5/8% Treasury Gilt 2054",
    "coupon": 1.625,
    "maturity": "2054-10-22",
-   "clean_price": 44.63,
-   "gry": 5.556,
+   "clean_price": 44.455,
+   "gry": 5.578,
    "site_after_tax": {
-    "zero": 5.556,
-    "basic": 5.009,
-    "higher": 4.471,
-    "additional": 4.339,
-    "basic2": 4.9,
-    "higher2": 4.365,
-    "additional2": 4.233
+    "zero": 5.578,
+    "basic": 5.029,
+    "higher": 4.49,
+    "additional": 4.357,
+    "basic2": 4.921,
+    "higher2": 4.384,
+    "additional2": 4.251
    }
   },
   {
@@ -1028,16 +1028,16 @@
    "name": "4 1/4% Treasury Gilt 2055",
    "coupon": 4.25,
    "maturity": "2055-12-07",
-   "clean_price": 81.59,
-   "gry": 5.532,
+   "clean_price": 81.33,
+   "gry": 5.553,
    "site_after_tax": {
-    "zero": 5.532,
-    "basic": 4.55,
-    "higher": 3.576,
-    "additional": 3.333,
-    "basic2": 4.354,
-    "higher2": 3.382,
-    "additional2": 3.14
+    "zero": 5.553,
+    "basic": 4.569,
+    "higher": 3.592,
+    "additional": 3.35,
+    "basic2": 4.373,
+    "higher2": 3.398,
+    "additional2": 3.156
    }
   },
   {
@@ -1045,16 +1045,16 @@
    "name": "5 3/8% Treasury Gilt 2056",
    "coupon": 5.375,
    "maturity": "2056-01-31",
-   "clean_price": 97.61,
-   "gry": 5.541,
+   "clean_price": 97.32,
+   "gry": 5.561,
    "site_after_tax": {
-    "zero": 5.541,
-    "basic": 4.447,
-    "higher": 3.354,
-    "additional": 3.081,
-    "basic2": 4.228,
-    "higher2": 3.136,
-    "additional2": 2.863
+    "zero": 5.561,
+    "basic": 4.465,
+    "higher": 3.37,
+    "additional": 3.097,
+    "basic2": 4.246,
+    "higher2": 3.151,
+    "additional2": 2.878
    }
   },
   {
@@ -1062,16 +1062,16 @@
    "name": "1 3/4% Treasury Gilt 2057",
    "coupon": 1.75,
    "maturity": "2057-07-22",
-   "clean_price": 44.46,
-   "gry": 5.538,
+   "clean_price": 44.29,
+   "gry": 5.558,
    "site_after_tax": {
-    "zero": 5.538,
-    "basic": 4.938,
-    "higher": 4.351,
-    "additional": 4.206,
-    "basic2": 4.819,
-    "higher2": 4.235,
-    "additional2": 4.091
+    "zero": 5.558,
+    "basic": 4.957,
+    "higher": 4.369,
+    "additional": 4.224,
+    "basic2": 4.838,
+    "higher2": 4.252,
+    "additional2": 4.108
    }
   },
   {
@@ -1079,16 +1079,16 @@
    "name": "4% Treasury Gilt 2060",
    "coupon": 4.0,
    "maturity": "2060-01-22",
-   "clean_price": 77.25,
-   "gry": 5.5,
+   "clean_price": 76.99,
+   "gry": 5.521,
    "site_after_tax": {
-    "zero": 5.5,
-    "basic": 4.534,
-    "higher": 3.578,
-    "additional": 3.341,
-    "basic2": 4.342,
-    "higher2": 3.389,
-    "additional2": 3.152
+    "zero": 5.521,
+    "basic": 4.552,
+    "higher": 3.595,
+    "additional": 3.357,
+    "basic2": 4.36,
+    "higher2": 3.404,
+    "additional2": 3.167
    }
   },
   {
@@ -1096,16 +1096,16 @@
    "name": "0 1/2% Treasury Gilt 2061",
    "coupon": 0.5,
    "maturity": "2061-10-22",
-   "clean_price": 23.905,
-   "gry": 5.325,
+   "clean_price": 23.775,
+   "gry": 5.347,
    "site_after_tax": {
-    "zero": 5.325,
-    "basic": 5.082,
-    "higher": 4.842,
-    "additional": 4.783,
-    "basic2": 5.033,
-    "higher2": 4.795,
-    "additional2": 4.736
+    "zero": 5.347,
+    "basic": 5.102,
+    "higher": 4.862,
+    "additional": 4.802,
+    "basic2": 5.054,
+    "higher2": 4.814,
+    "additional2": 4.755
    }
   },
   {
@@ -1113,16 +1113,16 @@
    "name": "4% Treasury Gilt 2063",
    "coupon": 4.0,
    "maturity": "2063-10-22",
-   "clean_price": 76.52,
-   "gry": 5.492,
+   "clean_price": 76.26,
+   "gry": 5.512,
    "site_after_tax": {
-    "zero": 5.492,
-    "basic": 4.513,
-    "higher": 3.547,
-    "additional": 3.307,
-    "basic2": 4.319,
-    "higher2": 3.355,
-    "additional2": 3.116
+    "zero": 5.512,
+    "basic": 4.531,
+    "higher": 3.562,
+    "additional": 3.322,
+    "basic2": 4.336,
+    "higher2": 3.37,
+    "additional2": 3.13
    }
   },
   {
@@ -1130,16 +1130,16 @@
    "name": "2 1/2% Treasury Gilt 2065",
    "coupon": 2.5,
    "maturity": "2065-07-22",
-   "clean_price": 52.95,
-   "gry": 5.421,
+   "clean_price": 52.73,
+   "gry": 5.444,
    "site_after_tax": {
-    "zero": 5.421,
-    "basic": 4.626,
-    "higher": 3.851,
-    "additional": 3.661,
-    "basic2": 4.469,
-    "higher2": 3.7,
-    "additional2": 3.51
+    "zero": 5.444,
+    "basic": 4.646,
+    "higher": 3.869,
+    "additional": 3.678,
+    "basic2": 4.488,
+    "higher2": 3.716,
+    "additional2": 3.526
    }
   },
   {
@@ -1147,16 +1147,16 @@
    "name": "3 1/2% Treasury Gilt 2068",
    "coupon": 3.5,
    "maturity": "2068-07-22",
-   "clean_price": 68.68,
-   "gry": 5.397,
+   "clean_price": 68.4,
+   "gry": 5.42,
    "site_after_tax": {
-    "zero": 5.397,
-    "basic": 4.463,
-    "higher": 3.545,
-    "additional": 3.319,
-    "basic2": 4.278,
-    "higher2": 3.364,
-    "additional2": 3.139
+    "zero": 5.42,
+    "basic": 4.483,
+    "higher": 3.562,
+    "additional": 3.335,
+    "basic2": 4.297,
+    "higher2": 3.381,
+    "additional2": 3.154
    }
   },
   {
@@ -1164,16 +1164,16 @@
    "name": "1 5/8% Treasury Gilt 2071",
    "coupon": 1.625,
    "maturity": "2071-10-22",
-   "clean_price": 38.22,
-   "gry": 5.189,
+   "clean_price": 38.05,
+   "gry": 5.209,
    "site_after_tax": {
-    "zero": 5.189,
-    "basic": 4.534,
-    "higher": 3.904,
-    "additional": 3.751,
-    "basic2": 4.406,
-    "higher2": 3.781,
-    "additional2": 3.629
+    "zero": 5.209,
+    "basic": 4.552,
+    "higher": 3.92,
+    "additional": 3.766,
+    "basic2": 4.424,
+    "higher2": 3.797,
+    "additional2": 3.644
    }
   },
   {
@@ -1181,16 +1181,16 @@
    "name": "1 1/8% Treasury Gilt 2073",
    "coupon": 1.125,
    "maturity": "2073-10-22",
-   "clean_price": 30.09,
-   "gry": 5.01,
+   "clean_price": 29.95,
+   "gry": 5.029,
    "site_after_tax": {
-    "zero": 5.01,
-    "basic": 4.483,
-    "higher": 3.978,
-    "additional": 3.855,
-    "basic2": 4.38,
-    "higher2": 3.879,
-    "additional2": 3.757
+    "zero": 5.029,
+    "basic": 4.5,
+    "higher": 3.993,
+    "additional": 3.869,
+    "basic2": 4.397,
+    "higher2": 3.894,
+    "additional2": 3.771
    }
   }
  ]
