@@ -1,7 +1,7 @@
 {
  "source": "https://www.dividenddata.co.uk/uk-gilts-prices-yields.py",
- "price_date": "2026-12-31",
- "fetched": "2026-12-31T19:02:28",
+ "price_date": "2027-01-01",
+ "fetched": "2027-01-01T19:05:14",
  "gilts": [
   {
    "ticker": "T27A",
@@ -9,15 +9,15 @@
    "coupon": 4.125,
    "maturity": "2027-01-29",
    "clean_price": 99.99,
-   "gry": 4.217,
+   "gry": 4.221,
    "site_after_tax": {
-    "zero": 4.217,
-    "basic": 3.404,
-    "higher": 2.589,
-    "additional": 2.385,
-    "basic2": 3.242,
-    "higher2": 2.426,
-    "additional2": 2.222
+    "zero": 4.221,
+    "basic": 3.409,
+    "higher": 2.594,
+    "additional": 2.39,
+    "basic2": 3.246,
+    "higher2": 2.43,
+    "additional2": 2.226
    }
   },
   {
@@ -26,15 +26,15 @@
    "coupon": 3.75,
    "maturity": "2027-03-07",
    "clean_price": 99.92,
-   "gry": 4.17,
+   "gry": 4.177,
    "site_after_tax": {
-    "zero": 4.17,
-    "basic": 3.428,
-    "higher": 2.683,
-    "additional": 2.497,
-    "basic2": 3.279,
-    "higher2": 2.534,
-    "additional2": 2.348
+    "zero": 4.177,
+    "basic": 3.434,
+    "higher": 2.69,
+    "additional": 2.504,
+    "basic2": 3.285,
+    "higher2": 2.541,
+    "additional2": 2.354
    }
   },
   {
@@ -43,15 +43,15 @@
    "coupon": 1.25,
    "maturity": "2027-07-22",
    "clean_price": 98.52,
-   "gry": 3.948,
+   "gry": 3.961,
    "site_after_tax": {
-    "zero": 3.948,
-    "basic": 3.695,
-    "higher": 3.442,
-    "additional": 3.378,
-    "basic2": 3.644,
-    "higher2": 3.391,
-    "additional2": 3.328
+    "zero": 3.961,
+    "basic": 3.708,
+    "higher": 3.455,
+    "additional": 3.391,
+    "basic2": 3.657,
+    "higher2": 3.404,
+    "additional2": 3.341
    }
   },
   {
@@ -77,15 +77,15 @@
    "coupon": 0.125,
    "maturity": "2028-01-31",
    "clean_price": 96.19,
-   "gry": 3.743,
+   "gry": 3.753,
    "site_after_tax": {
-    "zero": 3.743,
-    "basic": 3.718,
-    "higher": 3.692,
-    "additional": 3.686,
-    "basic2": 3.713,
-    "higher2": 3.687,
-    "additional2": 3.681
+    "zero": 3.753,
+    "basic": 3.727,
+    "higher": 3.701,
+    "additional": 3.695,
+    "basic2": 3.722,
+    "higher2": 3.696,
+    "additional2": 3.69
    }
   },
   {
@@ -94,13 +94,13 @@
    "coupon": 4.375,
    "maturity": "2028-03-07",
    "clean_price": 99.72,
-   "gry": 4.616,
+   "gry": 4.617,
    "site_after_tax": {
-    "zero": 4.616,
-    "basic": 3.741,
+    "zero": 4.617,
+    "basic": 3.742,
     "higher": 2.866,
     "additional": 2.647,
-    "basic2": 3.566,
+    "basic2": 3.567,
     "higher2": 2.691,
     "additional2": 2.472
    }
@@ -116,9 +116,9 @@
     "zero": 4.644,
     "basic": 3.743,
     "higher": 2.843,
-    "additional": 2.617,
+    "additional": 2.618,
     "basic2": 3.563,
-    "higher2": 2.662,
+    "higher2": 2.663,
     "additional2": 2.437
    }
   },
@@ -128,15 +128,15 @@
    "coupon": 1.625,
    "maturity": "2028-10-22",
    "clean_price": 94.99,
-   "gry": 4.542,
+   "gry": 4.546,
    "site_after_tax": {
-    "zero": 4.542,
-    "basic": 4.206,
-    "higher": 3.871,
-    "additional": 3.787,
-    "basic2": 4.139,
-    "higher2": 3.804,
-    "additional2": 3.72
+    "zero": 4.546,
+    "basic": 4.211,
+    "higher": 3.875,
+    "additional": 3.791,
+    "basic2": 4.144,
+    "higher2": 3.808,
+    "additional2": 3.724
    }
   },
   {
@@ -145,15 +145,15 @@
    "coupon": 6.0,
    "maturity": "2028-12-07",
    "clean_price": 102.83,
-   "gry": 4.455,
+   "gry": 4.452,
    "site_after_tax": {
-    "zero": 4.455,
-    "basic": 3.277,
-    "higher": 2.099,
-    "additional": 1.804,
-    "basic2": 3.041,
-    "higher2": 1.863,
-    "additional2": 1.568
+    "zero": 4.452,
+    "basic": 3.275,
+    "higher": 2.097,
+    "additional": 1.802,
+    "basic2": 3.039,
+    "higher2": 1.861,
+    "additional2": 1.566
    }
   },
   {
@@ -162,15 +162,15 @@
    "coupon": 0.5,
    "maturity": "2029-01-31",
    "clean_price": 92.33,
-   "gry": 4.391,
+   "gry": 4.396,
    "site_after_tax": {
-    "zero": 4.391,
-    "basic": 4.286,
-    "higher": 4.181,
-    "additional": 4.155,
-    "basic2": 4.265,
-    "higher2": 4.16,
-    "additional2": 4.134
+    "zero": 4.396,
+    "basic": 4.291,
+    "higher": 4.186,
+    "additional": 4.16,
+    "basic2": 4.27,
+    "higher2": 4.165,
+    "additional2": 4.139
    }
   },
   {
@@ -179,15 +179,15 @@
    "coupon": 4.0,
    "maturity": "2029-05-22",
    "clean_price": 98.42,
-   "gry": 4.704,
+   "gry": 4.705,
    "site_after_tax": {
-    "zero": 4.704,
-    "basic": 3.897,
+    "zero": 4.705,
+    "basic": 3.898,
     "higher": 3.09,
     "additional": 2.888,
     "basic2": 3.736,
-    "higher2": 2.928,
-    "additional2": 2.726
+    "higher2": 2.929,
+    "additional2": 2.727
    }
   },
   {
@@ -196,14 +196,14 @@
    "coupon": 4.125,
    "maturity": "2029-07-22",
    "clean_price": 98.64,
-   "gry": 4.694,
+   "gry": 4.695,
    "site_after_tax": {
-    "zero": 4.694,
-    "basic": 3.862,
+    "zero": 4.695,
+    "basic": 3.863,
     "higher": 3.031,
     "additional": 2.823,
-    "basic2": 3.696,
-    "higher2": 2.864,
+    "basic2": 3.697,
+    "higher2": 2.865,
     "additional2": 2.657
    }
   },
@@ -213,15 +213,15 @@
    "coupon": 0.875,
    "maturity": "2029-10-22",
    "clean_price": 90.47,
-   "gry": 4.527,
+   "gry": 4.531,
    "site_after_tax": {
-    "zero": 4.527,
-    "basic": 4.342,
-    "higher": 4.156,
-    "additional": 4.11,
-    "basic2": 4.305,
-    "higher2": 4.119,
-    "additional2": 4.072
+    "zero": 4.531,
+    "basic": 4.345,
+    "higher": 4.16,
+    "additional": 4.113,
+    "basic2": 4.308,
+    "higher2": 4.122,
+    "additional2": 4.076
    }
   },
   {
@@ -230,13 +230,13 @@
    "coupon": 4.375,
    "maturity": "2030-03-07",
    "clean_price": 98.9,
-   "gry": 4.749,
+   "gry": 4.75,
    "site_after_tax": {
-    "zero": 4.749,
-    "basic": 3.869,
+    "zero": 4.75,
+    "basic": 3.87,
     "higher": 2.989,
     "additional": 2.769,
-    "basic2": 3.693,
+    "basic2": 3.694,
     "higher2": 2.813,
     "additional2": 2.593
    }
@@ -264,15 +264,15 @@
    "coupon": 0.375,
    "maturity": "2030-10-22",
    "clean_price": 85.59,
-   "gry": 4.538,
+   "gry": 4.541,
    "site_after_tax": {
-    "zero": 4.538,
-    "basic": 4.456,
-    "higher": 4.374,
-    "additional": 4.354,
-    "basic2": 4.44,
-    "higher2": 4.358,
-    "additional2": 4.338
+    "zero": 4.541,
+    "basic": 4.459,
+    "higher": 4.377,
+    "additional": 4.357,
+    "basic2": 4.443,
+    "higher2": 4.361,
+    "additional2": 4.341
    }
   },
   {
@@ -302,10 +302,10 @@
    "site_after_tax": {
     "zero": 4.758,
     "basic": 3.922,
-    "higher": 3.085,
-    "additional": 2.876,
-    "basic2": 3.754,
-    "higher2": 2.918,
+    "higher": 3.086,
+    "additional": 2.877,
+    "basic2": 3.755,
+    "higher2": 2.919,
     "additional2": 2.709
    }
   },
@@ -315,15 +315,15 @@
    "coupon": 0.25,
    "maturity": "2031-07-31",
    "clean_price": 82.22,
-   "gry": 4.596,
+   "gry": 4.598,
    "site_after_tax": {
-    "zero": 4.596,
-    "basic": 4.54,
-    "higher": 4.484,
-    "additional": 4.47,
-    "basic2": 4.529,
-    "higher2": 4.473,
-    "additional2": 4.459
+    "zero": 4.598,
+    "basic": 4.542,
+    "higher": 4.486,
+    "additional": 4.473,
+    "basic2": 4.531,
+    "higher2": 4.475,
+    "additional2": 4.461
    }
   },
   {
@@ -349,15 +349,15 @@
    "coupon": 1.0,
    "maturity": "2032-01-31",
    "clean_price": 83.13,
-   "gry": 4.776,
+   "gry": 4.778,
    "site_after_tax": {
-    "zero": 4.776,
-    "basic": 4.554,
-    "higher": 4.333,
-    "additional": 4.277,
-    "basic2": 4.51,
-    "higher2": 4.288,
-    "additional2": 4.233
+    "zero": 4.778,
+    "basic": 4.556,
+    "higher": 4.335,
+    "additional": 4.279,
+    "basic2": 4.512,
+    "higher2": 4.29,
+    "additional2": 4.235
    }
   },
   {
@@ -374,7 +374,7 @@
     "additional": 2.72,
     "basic2": 3.696,
     "higher2": 2.767,
-    "additional2": 2.534
+    "additional2": 2.535
    }
   },
   {
@@ -387,7 +387,7 @@
    "site_after_tax": {
     "zero": 4.771,
     "basic": 3.909,
-    "higher": 3.046,
+    "higher": 3.047,
     "additional": 2.831,
     "basic2": 3.736,
     "higher2": 2.874,
@@ -405,10 +405,10 @@
     "zero": 4.853,
     "basic": 4.17,
     "higher": 3.487,
-    "additional": 3.316,
-    "basic2": 4.033,
-    "higher2": 3.35,
-    "additional2": 3.179
+    "additional": 3.317,
+    "basic2": 4.034,
+    "higher2": 3.351,
+    "additional2": 3.18
    }
   },
   {
@@ -434,15 +434,15 @@
    "coupon": 0.875,
    "maturity": "2033-07-31",
    "clean_price": 77.72,
-   "gry": 4.871,
+   "gry": 4.873,
    "site_after_tax": {
-    "zero": 4.871,
-    "basic": 4.67,
-    "higher": 4.468,
-    "additional": 4.418,
-    "basic2": 4.629,
-    "higher2": 4.428,
-    "additional2": 4.378
+    "zero": 4.873,
+    "basic": 4.671,
+    "higher": 4.47,
+    "additional": 4.42,
+    "basic2": 4.631,
+    "higher2": 4.43,
+    "additional2": 4.379
    }
   },
   {
@@ -475,8 +475,8 @@
     "higher": 3.219,
     "additional": 3.001,
     "basic2": 3.917,
-    "higher2": 3.044,
-    "additional2": 2.826
+    "higher2": 3.045,
+    "additional2": 2.827
    }
   },
   {
@@ -485,9 +485,9 @@
    "coupon": 4.5,
    "maturity": "2034-09-07",
    "clean_price": 97.15,
-   "gry": 4.949,
+   "gry": 4.95,
    "site_after_tax": {
-    "zero": 4.949,
+    "zero": 4.95,
     "basic": 4.035,
     "higher": 3.12,
     "additional": 2.891,
@@ -510,7 +510,7 @@
     "additional": 2.965,
     "basic2": 3.93,
     "higher2": 3.011,
-    "additional2": 2.781
+    "additional2": 2.782
    }
   },
   {
@@ -519,15 +519,15 @@
    "coupon": 0.625,
    "maturity": "2035-07-31",
    "clean_price": 69.71,
-   "gry": 5.01,
+   "gry": 5.011,
    "site_after_tax": {
-    "zero": 5.01,
-    "basic": 4.857,
-    "higher": 4.705,
-    "additional": 4.667,
-    "basic2": 4.827,
-    "higher2": 4.674,
-    "additional2": 4.636
+    "zero": 5.011,
+    "basic": 4.859,
+    "higher": 4.706,
+    "additional": 4.668,
+    "basic2": 4.828,
+    "higher2": 4.676,
+    "additional2": 4.637
    }
   },
   {
@@ -541,7 +541,7 @@
     "zero": 5.078,
     "basic": 4.115,
     "higher": 3.152,
-    "additional": 2.911,
+    "additional": 2.912,
     "basic2": 3.922,
     "higher2": 2.96,
     "additional2": 2.719
@@ -553,14 +553,14 @@
    "coupon": 4.25,
    "maturity": "2036-03-07",
    "clean_price": 93.82,
-   "gry": 5.1,
+   "gry": 5.101,
    "site_after_tax": {
-    "zero": 5.1,
+    "zero": 5.101,
     "basic": 4.218,
     "higher": 3.337,
-    "additional": 3.116,
+    "additional": 3.117,
     "basic2": 4.042,
-    "higher2": 3.16,
+    "higher2": 3.161,
     "additional2": 2.94
    }
   },
@@ -604,15 +604,15 @@
    "coupon": 1.75,
    "maturity": "2037-09-07",
    "clean_price": 71.87,
-   "gry": 5.218,
+   "gry": 5.219,
    "site_after_tax": {
-    "zero": 5.218,
-    "basic": 4.796,
-    "higher": 4.374,
-    "additional": 4.269,
-    "basic2": 4.711,
-    "higher2": 4.29,
-    "additional2": 4.185
+    "zero": 5.219,
+    "basic": 4.797,
+    "higher": 4.375,
+    "additional": 4.27,
+    "basic2": 4.712,
+    "higher2": 4.291,
+    "additional2": 4.186
    }
   },
   {
@@ -621,14 +621,14 @@
    "coupon": 3.75,
    "maturity": "2038-01-29",
    "clean_price": 87.39,
-   "gry": 5.266,
+   "gry": 5.267,
    "site_after_tax": {
-    "zero": 5.266,
+    "zero": 5.267,
     "basic": 4.454,
-    "higher": 3.643,
+    "higher": 3.644,
     "additional": 3.441,
     "basic2": 4.292,
-    "higher2": 3.481,
+    "higher2": 3.482,
     "additional2": 3.279
    }
   },
@@ -641,7 +641,7 @@
    "gry": 5.315,
    "site_after_tax": {
     "zero": 5.315,
-    "basic": 4.335,
+    "basic": 4.336,
     "higher": 3.357,
     "additional": 3.112,
     "basic2": 4.14,
@@ -655,15 +655,15 @@
    "coupon": 1.125,
    "maturity": "2039-01-31",
    "clean_price": 63.03,
-   "gry": 5.309,
+   "gry": 5.31,
    "site_after_tax": {
-    "zero": 5.309,
-    "basic": 5.017,
+    "zero": 5.31,
+    "basic": 5.018,
     "higher": 4.726,
-    "additional": 4.653,
+    "additional": 4.654,
     "basic2": 4.959,
-    "higher2": 4.667,
-    "additional2": 4.595
+    "higher2": 4.668,
+    "additional2": 4.596
    }
   },
   {
@@ -694,7 +694,7 @@
     "zero": 5.392,
     "basic": 4.462,
     "higher": 3.534,
-    "additional": 3.302,
+    "additional": 3.303,
     "basic2": 4.276,
     "higher2": 3.349,
     "additional2": 3.117
@@ -706,14 +706,14 @@
    "coupon": 4.25,
    "maturity": "2040-12-07",
    "clean_price": 88.77,
-   "gry": 5.407,
+   "gry": 5.408,
    "site_after_tax": {
-    "zero": 5.407,
+    "zero": 5.408,
     "basic": 4.493,
     "higher": 3.581,
     "additional": 3.353,
     "basic2": 4.31,
-    "higher2": 3.398,
+    "higher2": 3.399,
     "additional2": 3.171
    }
   },
@@ -740,15 +740,15 @@
    "coupon": 1.25,
    "maturity": "2041-10-22",
    "clean_price": 57.63,
-   "gry": 5.458,
+   "gry": 5.459,
    "site_after_tax": {
-    "zero": 5.458,
-    "basic": 5.115,
-    "higher": 4.773,
-    "additional": 4.688,
+    "zero": 5.459,
+    "basic": 5.116,
+    "higher": 4.774,
+    "additional": 4.689,
     "basic2": 5.047,
-    "higher2": 4.705,
-    "additional2": 4.62
+    "higher2": 4.706,
+    "additional2": 4.621
    }
   },
   {
@@ -795,7 +795,7 @@
    "site_after_tax": {
     "zero": 5.597,
     "basic": 4.816,
-    "higher": 4.039,
+    "higher": 4.04,
     "additional": 3.846,
     "basic2": 4.66,
     "higher2": 3.885,
@@ -808,9 +808,9 @@
    "coupon": 3.5,
    "maturity": "2045-01-22",
    "clean_price": 76.21,
-   "gry": 5.612,
+   "gry": 5.613,
    "site_after_tax": {
-    "zero": 5.612,
+    "zero": 5.613,
     "basic": 4.782,
     "higher": 3.956,
     "additional": 3.75,
@@ -825,15 +825,15 @@
    "coupon": 0.875,
    "maturity": "2046-01-31",
    "clean_price": 44.59,
-   "gry": 5.661,
+   "gry": 5.662,
    "site_after_tax": {
-    "zero": 5.661,
-    "basic": 5.38,
+    "zero": 5.662,
+    "basic": 5.381,
     "higher": 5.102,
-    "additional": 5.032,
+    "additional": 5.033,
     "basic2": 5.325,
-    "higher2": 5.046,
-    "additional2": 4.977
+    "higher2": 5.047,
+    "additional2": 4.978
    }
   },
   {
@@ -863,11 +863,11 @@
    "site_after_tax": {
     "zero": 5.695,
     "basic": 5.235,
-    "higher": 4.78,
-    "additional": 4.667,
+    "higher": 4.781,
+    "additional": 4.668,
     "basic2": 5.144,
     "higher2": 4.69,
-    "additional2": 4.577
+    "additional2": 4.578
    }
   },
   {
@@ -880,11 +880,11 @@
    "site_after_tax": {
     "zero": 5.696,
     "basic": 5.163,
-    "higher": 4.636,
+    "higher": 4.637,
     "additional": 4.506,
     "basic2": 5.057,
     "higher2": 4.532,
-    "additional2": 4.401
+    "additional2": 4.402
    }
   },
   {
@@ -898,10 +898,10 @@
     "zero": 5.658,
     "basic": 4.687,
     "higher": 3.722,
-    "additional": 3.481,
+    "additional": 3.482,
     "basic2": 4.493,
-    "higher2": 3.529,
-    "additional2": 3.289
+    "higher2": 3.53,
+    "additional2": 3.29
    }
   },
   {
@@ -914,9 +914,9 @@
    "site_after_tax": {
     "zero": 5.702,
     "basic": 5.466,
-    "higher": 5.232,
-    "additional": 5.174,
-    "basic2": 5.419,
+    "higher": 5.233,
+    "additional": 5.175,
+    "basic2": 5.42,
     "higher2": 5.186,
     "additional2": 5.128
    }
@@ -950,7 +950,7 @@
     "basic": 4.769,
     "higher": 3.857,
     "additional": 3.63,
-    "basic2": 4.585,
+    "basic2": 4.586,
     "higher2": 3.676,
     "additional2": 3.45
    }
@@ -965,11 +965,11 @@
    "site_after_tax": {
     "zero": 5.742,
     "basic": 5.224,
-    "higher": 4.715,
+    "higher": 4.716,
     "additional": 4.59,
     "basic2": 5.122,
     "higher2": 4.615,
-    "additional2": 4.489
+    "additional2": 4.49
    }
   },
   {
@@ -983,7 +983,7 @@
     "zero": 5.719,
     "basic": 4.788,
     "higher": 3.867,
-    "additional": 3.638,
+    "additional": 3.639,
     "basic2": 4.603,
     "higher2": 3.684,
     "additional2": 3.456
@@ -1012,15 +1012,15 @@
    "coupon": 1.625,
    "maturity": "2054-10-22",
    "clean_price": 43.46,
-   "gry": 5.703,
+   "gry": 5.704,
    "site_after_tax": {
-    "zero": 5.703,
-    "basic": 5.145,
-    "higher": 4.598,
+    "zero": 5.704,
+    "basic": 5.146,
+    "higher": 4.599,
     "additional": 4.463,
     "basic2": 5.035,
     "higher2": 4.49,
-    "additional2": 4.355
+    "additional2": 4.356
    }
   },
   {
@@ -1103,9 +1103,9 @@
     "basic": 5.196,
     "higher": 4.951,
     "additional": 4.891,
-    "basic2": 5.146,
+    "basic2": 5.147,
     "higher2": 4.903,
-    "additional2": 4.842
+    "additional2": 4.843
    }
   },
   {
@@ -1139,7 +1139,7 @@
     "additional": 3.774,
     "basic2": 4.6,
     "higher2": 3.813,
-    "additional2": 3.619
+    "additional2": 3.62
    }
   },
   {
@@ -1185,12 +1185,12 @@
    "gry": 5.148,
    "site_after_tax": {
     "zero": 5.148,
-    "basic": 4.605,
+    "basic": 4.606,
     "higher": 4.086,
     "additional": 3.96,
     "basic2": 4.5,
     "higher2": 3.985,
-    "additional2": 3.859
+    "additional2": 3.86
    }
   }
  ]
